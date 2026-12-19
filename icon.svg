@@ -4,11 +4,11 @@
  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2b84b"/><stop offset="1" stop-color="#d98324"/></linearGradient>
  <linearGradient id="wbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#f1efec"/></linearGradient>
  <linearGradient id="kbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a2a2c"/><stop offset="1" stop-color="#121213"/></linearGradient>
- <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.18"/></filter></defs><rect width="512" height="512" fill="url(#wbg)"/>
+ <filter id="sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#000" flood-opacity="0.18"/></filter></defs><style>.bg{fill:#ffffff}.hole{fill:#ffffff}@media (prefers-color-scheme:dark){.bg{fill:#1c1c1e}.hole{fill:#1c1c1e}}</style><rect class="bg" width="512" height="512" rx="112"/>
   <g filter="url(#sh)">
     <rect x="322" y="118" width="40" height="78" rx="6" fill="url(#gold)"/>
     <path d="M136 250 V392 a22 22 0 0 0 22 22 H354 a22 22 0 0 0 22 -22 V250 L256 150 Z" fill="url(#gold)"/>
     <path d="M98 262 L256 128 L414 262" fill="none" stroke="url(#roof)" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <path d="M226 414 V340 a30 30 0 0 1 60 0 V414 Z" fill="#ffffff"/>
-  <path d="M256 238 c-6 -12 -30 -14 -30 6 c0 14 18 24 30 34 c12 -10 30 -20 30 -34 c0 -20 -24 -18 -30 -6 Z" fill="#ffffff"/></svg>
+  <path d="M226 414 V340 a30 30 0 0 1 60 0 V414 Z" class="hole"/>
+  <path d="M256 238 c-6 -12 -30 -14 -30 6 c0 14 18 24 30 34 c12 -10 30 -20 30 -34 c0 -20 -24 -18 -30 -6 Z" class="hole"/></svg>
